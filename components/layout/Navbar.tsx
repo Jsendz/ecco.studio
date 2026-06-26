@@ -105,21 +105,21 @@ export function Navbar() {
                 animate={{ rotate: open ? 45 : 0, y: open ? 7 : 0 }}
                 transition={{ duration: 0.25 }}
                 className={`h-[1.5px] w-full block origin-center transition-colors ${
-                  isHero && !scrolled && !open ? "bg-white" : "bg-foreground"
+                  open ? "bg-background" : isHero && !scrolled ? "bg-white" : "bg-foreground"
                 }`}
               />
               <motion.span
                 animate={{ opacity: open ? 0 : 1 }}
                 transition={{ duration: 0.2 }}
                 className={`h-[1.5px] w-full block transition-colors ${
-                  isHero && !scrolled && !open ? "bg-white" : "bg-foreground"
+                  open ? "bg-background" : isHero && !scrolled ? "bg-white" : "bg-foreground"
                 }`}
               />
               <motion.span
                 animate={{ rotate: open ? -45 : 0, y: open ? -7 : 0 }}
                 transition={{ duration: 0.25 }}
                 className={`h-[1.5px] w-full block origin-center transition-colors ${
-                  isHero && !scrolled && !open ? "bg-white" : "bg-foreground"
+                  open ? "bg-background" : isHero && !scrolled ? "bg-white" : "bg-foreground"
                 }`}
               />
             </button>
