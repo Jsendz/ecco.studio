@@ -8,9 +8,9 @@ import type { Project } from "@/types";
 const ease: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
 const fallbackProjects: Pick<Project, "_id" | "title" | "slug" | "year" | "sector" | "coverImage" | "excerpt">[] = [
-  { _id: "1", title: "Urban Glow",     slug: { current: "urban-glow" },     year: 2025, sector: "Brand Identity",   coverImage: null as never, excerpt: "" },
-  { _id: "2", title: "Lumaris Health", slug: { current: "lumaris-health" },  year: 2025, sector: "Web Design",       coverImage: null as never, excerpt: "" },
-  { _id: "3", title: "Voltex",         slug: { current: "voltex" },          year: 2025, sector: "Motion Graphics",  coverImage: null as never, excerpt: "" },
+  { _id: "1", title: "RTVA",     slug: { current: "urban-glow" },     year: 2025, sector: "Content Creation",   coverImage: null as never, excerpt: "" },
+  { _id: "2", title: "Quelcom", slug: { current: "lumaris-health" },  year: 2025, sector: "Content Creation",       coverImage: null as never, excerpt: "" },
+  { _id: "3", title: "Roser D'ordino",         slug: { current: "voltex" },          year: 2025, sector: "Motion Graphics",  coverImage: null as never, excerpt: "" },
   { _id: "4", title: "Lumen",          slug: { current: "lumen" },           year: 2025, sector: "Video Production", coverImage: null as never, excerpt: "" },
 ];
 
