@@ -1,0 +1,182 @@
+{
+  "Navbar": {
+    "email": "Email",
+    "services": "Servicios",
+    "servicesValue": "Vídeo · Foto · Diseño",
+    "location": "Ubicación",
+    "locationValue": "Online",
+    "startProject": "Iniciar Proyecto →",
+    "toggleMenu": "Alternar menú"
+  },
+  "NavLinks": {
+    "home": "Inicio",
+    "projects": "Proyectos",
+    "contact": "Contacto"
+  },
+  "Hero": {
+    "videoEditing": "EDICIÓN DE VÍDEO",
+    "photoEditing": "EDICIÓN FOTOGRÁFICA",
+    "contentCreation": "CREACIÓN DE CONTENIDO",
+    "graphicDesign": "DISEÑO GRÁFICO",
+    "tagline": "Creamos historias visuales que mueven a las personas — audaces, refinadas y con propósito.",
+    "viewWork": "Ver Trabajo"
+  },
+  "Stats": {
+    "sectionLabel": "(01) Nuestro Compromiso",
+    "heading": "Calidad constante en cada proyecto, combinando artesanía visual con propósito.",
+    "body": "Creamos experiencias visuales donde la artesanía se une a la intención — combinando narrativa con claridad. Cada fotograma, corte y composición está diseñado para sentirse auténtico y significativo.",
+    "clientProjects": "Proyectos",
+    "yearsOfCraft": "Años de Oficio",
+    "creativeFocus": "Enfoque Creativo",
+    "trustedBy": "Con la confianza de",
+    "photography": "Fotografía"
+  },
+  "WhyEcco": {
+    "sectionLabel": "Por Qué Elegir Ecco",
+    "heading": "¿Por qué Ecco?",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Estrategia y Descubrimiento",
+        "description": "Comenzamos por entender tu marca, audiencia y objetivos. Una investigación profunda y sesiones de escucha garantizan que cada decisión creativa esté arraigada en el propósito y la intención empresarial."
+      },
+      {
+        "number": "02",
+        "title": "Dirección Creativa",
+        "description": "Nuestro equipo desarrolla conceptos visuales audaces que van más allá de la estética. Cada concepto es rigurosamente evaluado según tus objetivos antes de renderizar un solo fotograma."
+      },
+      {
+        "number": "03",
+        "title": "Producción y Acabado",
+        "description": "Ejecución de primer nivel. Nuestros editores y diseñadores se obsesionan con cada corte, color y composición — entregando trabajo que rinde tan brillantemente como se ve."
+      },
+      {
+        "number": "04",
+        "title": "Lanzamiento y Soporte",
+        "description": "Entregamos a tiempo, siempre. Tras el lanzamiento seguimos siendo tu socio creativo — listos para iterar, optimizar y amplificar tu contenido a medida que llega al mundo."
+      }
+    ]
+  },
+  "Services": {
+    "sectionLabel": "Lo Que Hacemos",
+    "heading": "Servicios",
+    "subheading": "Una suite completa de servicios creativos diseñados para hacer tu marca imposible de ignorar.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Producción y Edición de Vídeo",
+        "tags": ["Cinematografía", "Postproducción", "Gradación de Color", "Motion Graphics", "Reels y Shorts"],
+        "description": "Del metraje en bruto a la obra maestra cinematográfica — nuestros editores dan vida a tu historia con gradación de color de precisión, cortes fluidos y motion graphics que cautivan a las audiencias en todas las plataformas."
+      },
+      {
+        "number": "02",
+        "title": "Edición y Retoque Fotográfico",
+        "tags": ["Retrato", "Producto", "Lifestyle", "Comercial", "Composición"],
+        "description": "Retoque profesional que realza sin distorsionar. Preservamos la autenticidad elevando cada imagen — ya sea una sesión de campaña, catálogo de productos o editorial."
+      },
+      {
+        "number": "03",
+        "title": "Creación de Contenido",
+        "tags": ["Redes Sociales", "Sesiones de Campaña", "Storytelling", "Contenido de Marca", "UGC"],
+        "description": "Contenido que conecta. Planificamos, producimos y entregamos contenido visual irresistible creado para las plataformas donde vive tu audiencia — Instagram, TikTok, YouTube y más."
+      },
+      {
+        "number": "04",
+        "title": "Diseño Gráfico y Branding",
+        "tags": ["Identidad de Marca", "Diseño Editorial", "Activos Digitales", "Tipografía", "Packaging"],
+        "description": "Sistemas visuales construidos para durar. De identidades de marca y diseño de logotipos a material de marketing y activos digitales, creamos trabajo coherente e impactante en cada punto de contacto."
+      }
+    ]
+  },
+  "FAQ": {
+    "sectionLabel": "FAQ",
+    "heading": "Preguntas\nFrecuentes",
+    "fallbackItems": [
+      {
+        "_id": "1",
+        "question": "¿Cuál es su plazo de entrega habitual?",
+        "answer": "Los plazos varían según el alcance del proyecto. Una edición de vídeo estándar tarda 3–5 días hábiles; los proyectos de identidad de marca suelen durar 2–4 semanas. Acordamos un plazo antes de comenzar para que siempre sepas qué esperar.",
+        "order": 1
+      },
+      {
+        "_id": "2",
+        "question": "¿Ofrecen soluciones de precios personalizadas?",
+        "answer": "Sí. Cada proyecto es diferente y lo valoramos en consecuencia. Ofrecemos paquetes por proyecto y acuerdos de retención para clientes que necesitan soporte creativo continuo.",
+        "order": 2
+      },
+      {
+        "_id": "3",
+        "question": "¿En qué sectores se especializan?",
+        "answer": "Trabajamos en moda, belleza, lifestyle, tecnología, salud y hostelería. Nuestro enfoque visual se adapta a cualquier sector — nuestro punto fuerte son las marcas con algo que decir.",
+        "order": 3
+      },
+      {
+        "_id": "4",
+        "question": "¿Pueden gestionar tanto la dirección creativa como la ejecución?",
+        "answer": "Absolutamente — y aquí es donde brillamos. Podemos liderar todo el proceso creativo desde el concepto hasta la entrega, o intervenir en cualquier etapa. Tú decides cuán implicado quieres estar.",
+        "order": 4
+      },
+      {
+        "_id": "5",
+        "question": "¿Ofrecen soporte post-lanzamiento?",
+        "answer": "Sí. Ofrecemos rondas de revisión en todos los proyectos y asociaciones creativas continuas para clientes que deseen soporte continuado. Construimos relaciones duraderas, no entregas únicas.",
+        "order": 5
+      }
+    ]
+  },
+  "LatestWorks": {
+    "sectionLabel": "Grandes Proyectos",
+    "headingLine1": "Últimos",
+    "headingLine2": "Trabajos",
+    "description": "Creamos contenido visual que habla por sí mismo — simple, audaz y con propósito. Así es como transformamos los desafíos creativos en experiencias fluidas.",
+    "viewAll": "Ver Todos los Trabajos"
+  },
+  "Footer": {
+    "cta": "Trabajemos Juntos",
+    "heading": "¿Tienes un proyecto\nen mente?",
+    "startConversation": "Iniciar una conversación",
+    "navigation": "Navegación",
+    "services": "Servicios",
+    "contact": "Contacto",
+    "tagline": "Un estudio creativo que da vida a historias visuales que mueven a las personas.",
+    "copyright": "© {year} Ecco Studio. Todos los derechos reservados.",
+    "terms": "Términos y Condiciones",
+    "privacy": "Política de Privacidad",
+    "videoEditing": "Edición de Vídeo",
+    "photoEditing": "Edición Fotográfica",
+    "contentCreation": "Creación de Contenido",
+    "graphicDesign": "Diseño Gráfico"
+  },
+  "ContactPage": {
+    "getInTouch": "Contáctanos",
+    "heading1": "Inicia una",
+    "heading2": "conversación.",
+    "intro": "Tengas un briefing completamente formado o solo una idea que necesita forma, nos encantaría escucharte. La mayoría de los proyectos comienzan con una conversación.",
+    "sendMessage": "Enviar un Mensaje",
+    "contactDetails": "Datos de Contacto",
+    "responseTime": "Tiempo de Respuesta",
+    "responseTimeValue": "Respondemos a todas las consultas en 24 horas, normalmente mucho antes."
+  },
+  "ContactForm": {
+    "namePlaceholder": "Tu nombre",
+    "emailPlaceholder": "Correo electrónico",
+    "serviceDefault": "Servicio de interés",
+    "messagePlaceholder": "Cuéntanos sobre tu proyecto",
+    "send": "Enviar Mensaje",
+    "sending": "Enviando...",
+    "success": "Mensaje enviado. Nos pondremos en contacto en 24 horas.",
+    "serviceVideo": "Producción y Edición de Vídeo",
+    "servicePhoto": "Edición y Retoque Fotográfico",
+    "serviceContent": "Creación de Contenido",
+    "serviceDesign": "Diseño Gráfico y Branding",
+    "serviceMultiple": "Múltiples Servicios"
+  },
+  "ProjectsPage": {
+    "ourWork": "Nuestro Trabajo",
+    "heading": "Proyectos"
+  },
+  "MoreWorks": {
+    "heading": "Más Trabajos",
+    "viewAll": "Ver Todos →"
+  }
+}

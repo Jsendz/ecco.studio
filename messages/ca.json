@@ -1,0 +1,182 @@
+{
+  "Navbar": {
+    "email": "Email",
+    "services": "Serveis",
+    "servicesValue": "Vídeo · Foto · Disseny",
+    "location": "Ubicació",
+    "locationValue": "En línia",
+    "startProject": "Iniciar Projecte →",
+    "toggleMenu": "Alternar menú"
+  },
+  "NavLinks": {
+    "home": "Inici",
+    "projects": "Projectes",
+    "contact": "Contacte"
+  },
+  "Hero": {
+    "videoEditing": "EDICIÓ DE VÍDEO",
+    "photoEditing": "EDICIÓ FOTOGRÀFICA",
+    "contentCreation": "CREACIÓ DE CONTINGUT",
+    "graphicDesign": "DISSENY GRÀFIC",
+    "tagline": "Creem històries visuals que mouen les persones — audaces, refinades i amb propòsit.",
+    "viewWork": "Veure Treball"
+  },
+  "Stats": {
+    "sectionLabel": "(01) El Nostre Compromís",
+    "heading": "Qualitat constant en cada projecte, combinant artesania visual amb propòsit.",
+    "body": "Creem experiències visuals on l'artesania es troba amb la intenció — combinant narrativa amb claredat. Cada fotograma, tall i composició està dissenyat per sentir-se autèntic i significatiu.",
+    "clientProjects": "Projectes",
+    "yearsOfCraft": "Anys d'Ofici",
+    "creativeFocus": "Enfocament Creatiu",
+    "trustedBy": "Amb la confiança de",
+    "photography": "Fotografia"
+  },
+  "WhyEcco": {
+    "sectionLabel": "Per Què Triar Ecco",
+    "heading": "Per Què Ecco?",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Estratègia i Descoberta",
+        "description": "Comencem per entendre la teva marca, audiència i objectius. Una investigació profunda i sessions d'escolta garanteixen que cada decisió creativa estigui arrelada en el propòsit i la intenció empresarial."
+      },
+      {
+        "number": "02",
+        "title": "Direcció Creativa",
+        "description": "El nostre equip desenvolupa conceptes visuals audaços que van més enllà de l'estètica. Cada concepte és rigorosament avaluat segons els teus objectius abans de renderitzar un sol fotograma."
+      },
+      {
+        "number": "03",
+        "title": "Producció i Acabat",
+        "description": "Execució de primer nivell. Els nostres editors i dissenyadors s'obsessionen amb cada tall, color i composició — lliurant treballs que rendeixen tan brillantment com es veuen."
+      },
+      {
+        "number": "04",
+        "title": "Llançament i Suport",
+        "description": "Lliurem a temps, sempre. Després del llançament continuem sent el teu soci creatiu — preparats per iterar, optimitzar i amplificar el teu contingut a mesura que arriba al món."
+      }
+    ]
+  },
+  "Services": {
+    "sectionLabel": "El Que Fem",
+    "heading": "Serveis",
+    "subheading": "Una suite completa de serveis creatius dissenyats per fer la teva marca impossible d'ignorar.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Producció i Edició de Vídeo",
+        "tags": ["Cinematografia", "Postproducció", "Gradació de Color", "Motion Graphics", "Reels i Shorts"],
+        "description": "Del material en brut a l'obra mestra cinematogràfica — els nostres editors donen vida a la teva història amb gradació de color de precisió, talls fluids i motion graphics que captiven les audiències en totes les plataformes."
+      },
+      {
+        "number": "02",
+        "title": "Edició i Retoc Fotogràfic",
+        "tags": ["Retrat", "Producte", "Lifestyle", "Comercial", "Composició"],
+        "description": "Retoc professional que realça sense distorsionar. Preservem l'autenticitat elevant cada imatge — ja sigui una sessió de campanya, catàleg de productes o editorial."
+      },
+      {
+        "number": "03",
+        "title": "Creació de Contingut",
+        "tags": ["Xarxes Socials", "Sessions de Campanya", "Storytelling", "Contingut de Marca", "UGC"],
+        "description": "Contingut que connecta. Planifiquem, produïm i lliurem contingut visual irresistible creat per a les plataformes on viu la teva audiència — Instagram, TikTok, YouTube i més."
+      },
+      {
+        "number": "04",
+        "title": "Disseny Gràfic i Branding",
+        "tags": ["Identitat de Marca", "Disseny Editorial", "Actius Digitals", "Tipografia", "Packaging"],
+        "description": "Sistemes visuals construïts per durar. D'identitats de marca i disseny de logotips a material de màrqueting i actius digitals, creem treballs coherents i impactants en cada punt de contacte."
+      }
+    ]
+  },
+  "FAQ": {
+    "sectionLabel": "FAQ",
+    "heading": "Preguntes\nFrequents",
+    "fallbackItems": [
+      {
+        "_id": "1",
+        "question": "Quin és el vostre termini de lliurament habitual?",
+        "answer": "Els terminis varien segons l'abast del projecte. Una edició de vídeo estàndard triga 3–5 dies hàbils; els projectes d'identitat de marca solen durar 2–4 setmanes. Acordem un termini abans de començar perquè sempre sàpigues què esperar.",
+        "order": 1
+      },
+      {
+        "_id": "2",
+        "question": "Oferiu solucions de preus personalitzades?",
+        "answer": "Sí. Cada projecte és diferent i ho valorem en conseqüència. Oferim paquets per projecte i acords de retenció per a clients que necessiten suport creatiu continuat.",
+        "order": 2
+      },
+      {
+        "_id": "3",
+        "question": "En quins sectors us especialitzeu?",
+        "answer": "Treballem en moda, bellesa, lifestyle, tecnologia, salut i hostaleria. El nostre enfocament visual s'adapta a qualsevol sector — el nostre punt fort són les marques amb alguna cosa a dir.",
+        "order": 3
+      },
+      {
+        "_id": "4",
+        "question": "Podeu gestionar tant la direcció creativa com l'execució?",
+        "answer": "Absolutament — i aquí és on brillem. Podem liderar tot el procés creatiu des del concepte fins al lliurament, o intervenir en qualsevol etapa. Tu decideixes com d'implicat vols estar.",
+        "order": 4
+      },
+      {
+        "_id": "5",
+        "question": "Oferiu suport post-llançament?",
+        "answer": "Sí. Oferim rondes de revisió en tots els projectes i associacions creatives continuades per a clients que vulguin suport continuat. Construïm relacions duradores, no lliuraments únics.",
+        "order": 5
+      }
+    ]
+  },
+  "LatestWorks": {
+    "sectionLabel": "Grans Projectes",
+    "headingLine1": "Últims",
+    "headingLine2": "Treballs",
+    "description": "Creem contingut visual que parla per si sol — simple, audaç i amb propòsit. Aquí és com transformem els reptes creatius en experiències fluides.",
+    "viewAll": "Veure Tots els Treballs"
+  },
+  "Footer": {
+    "cta": "Treballem Junts",
+    "heading": "Tens un projecte\nen ment?",
+    "startConversation": "Iniciar una conversa",
+    "navigation": "Navegació",
+    "services": "Serveis",
+    "contact": "Contacte",
+    "tagline": "Un estudi creatiu que dona vida a històries visuals que mouen les persones.",
+    "copyright": "© {year} Ecco Studio. Tots els drets reservats.",
+    "terms": "Termes i Condicions",
+    "privacy": "Política de Privacitat",
+    "videoEditing": "Edició de Vídeo",
+    "photoEditing": "Edició Fotogràfica",
+    "contentCreation": "Creació de Contingut",
+    "graphicDesign": "Disseny Gràfic"
+  },
+  "ContactPage": {
+    "getInTouch": "Contacta'ns",
+    "heading1": "Inicia una",
+    "heading2": "conversa.",
+    "intro": "Tant si tens un briefing completament format com si només tens una idea que necessita forma, ens encantaria escoltar-te. La majoria dels projectes comencen amb una conversa.",
+    "sendMessage": "Enviar un Missatge",
+    "contactDetails": "Dades de Contacte",
+    "responseTime": "Temps de Resposta",
+    "responseTimeValue": "Responem a totes les consultes en 24 hores, normalment molt abans."
+  },
+  "ContactForm": {
+    "namePlaceholder": "El teu nom",
+    "emailPlaceholder": "Adreça de correu",
+    "serviceDefault": "Servei d'interès",
+    "messagePlaceholder": "Explica'ns el teu projecte",
+    "send": "Enviar Missatge",
+    "sending": "Enviant...",
+    "success": "Missatge enviat. Ens posarem en contacte en 24 hores.",
+    "serviceVideo": "Producció i Edició de Vídeo",
+    "servicePhoto": "Edició i Retoc Fotogràfic",
+    "serviceContent": "Creació de Contingut",
+    "serviceDesign": "Disseny Gràfic i Branding",
+    "serviceMultiple": "Múltiples Serveis"
+  },
+  "ProjectsPage": {
+    "ourWork": "La Nostra Feina",
+    "heading": "Projectes"
+  },
+  "MoreWorks": {
+    "heading": "Més Treballs",
+    "viewAll": "Veure Tot →"
+  }
+}

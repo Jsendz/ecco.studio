@@ -1,0 +1,182 @@
+{
+  "Navbar": {
+    "email": "Email",
+    "services": "Services",
+    "servicesValue": "Video · Photo · Design",
+    "location": "Location",
+    "locationValue": "Based Online",
+    "startProject": "Start a Project →",
+    "toggleMenu": "Toggle menu"
+  },
+  "NavLinks": {
+    "home": "Home",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "videoEditing": "VIDEO EDITING",
+    "photoEditing": "PHOTO EDITING",
+    "contentCreation": "CONTENT CREATION",
+    "graphicDesign": "GRAPHIC DESIGN",
+    "tagline": "We create visual stories that move people - bold, refined, and purpose-driven.",
+    "viewWork": "View Work"
+  },
+  "Stats": {
+    "sectionLabel": "(01) Our Commitment",
+    "heading": "Consistent quality in every project, blending visual craft with purpose.",
+    "body": "We create visual experiences where craft meets intention — blending storytelling with clarity. Every frame, cut, and composition is designed to feel authentic and meaningful.",
+    "clientProjects": "Client Projects",
+    "yearsOfCraft": "Years of Craft",
+    "creativeFocus": "Creative Focus",
+    "trustedBy": "Trusted by",
+    "photography": "Photography"
+  },
+  "WhyEcco": {
+    "sectionLabel": "Why Choose Ecco",
+    "heading": "Why Ecco?",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Strategy & Discovery",
+        "description": "We begin by understanding your brand, audience, and goals. Deep research and listening sessions ensure every creative decision is rooted in purpose and business intent."
+      },
+      {
+        "number": "02",
+        "title": "Creative Direction",
+        "description": "Our team develops bold visual concepts that are more than aesthetics. Each concept is rigorously tested against your objectives before a single frame is rendered."
+      },
+      {
+        "number": "03",
+        "title": "Production & Polish",
+        "description": "World-class execution. Our editors and designers obsess over every cut, colour, and composition — delivering work that performs as brilliantly as it looks."
+      },
+      {
+        "number": "04",
+        "title": "Launch & Support",
+        "description": "We deliver on time, every time. Post-launch we remain your creative partner — ready to iterate, optimise, and amplify your content as it reaches the world."
+      }
+    ]
+  },
+  "Services": {
+    "sectionLabel": "What We Do",
+    "heading": "Services",
+    "subheading": "A complete suite of creative services designed to make your brand impossible to ignore.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Video Production & Editing",
+        "tags": ["Cinematography", "Post-Production", "Colour Grading", "Motion Graphics", "Reels & Shorts"],
+        "description": "From raw footage to cinematic masterpiece — our editors bring your story to life with precision colour grading, seamless cuts, and motion graphics that captivate audiences across every platform."
+      },
+      {
+        "number": "02",
+        "title": "Photo Editing & Retouching",
+        "tags": ["Portrait", "Product", "Lifestyle", "Commercial", "Compositing"],
+        "description": "Professional retouching that enhances without distorting. We preserve authenticity while elevating every image — whether it's a campaign shoot, product catalogue, or editorial spread."
+      },
+      {
+        "number": "03",
+        "title": "Content Creation",
+        "tags": ["Social Media", "Campaign Shoots", "Storytelling", "Brand Content", "UGC"],
+        "description": "Content that connects. We plan, produce, and deliver thumb-stopping visuals built for the platforms your audience lives on — Instagram, TikTok, YouTube, and beyond."
+      },
+      {
+        "number": "04",
+        "title": "Graphic Design & Branding",
+        "tags": ["Brand Identity", "Print Design", "Digital Assets", "Typography", "Packaging"],
+        "description": "Visual systems built to last. From brand identities and logo design to marketing collateral and digital assets, we create consistent, compelling work across every touchpoint."
+      }
+    ]
+  },
+  "FAQ": {
+    "sectionLabel": "FAQ",
+    "heading": "Frequently\nAsked\nQuestions",
+    "fallbackItems": [
+      {
+        "_id": "1",
+        "question": "What is your typical turnaround time?",
+        "answer": "Project timelines vary by scope. A standard video edit takes 3–5 business days; brand identity projects typically span 2–4 weeks. We agree on a timeline before starting so you always know what to expect.",
+        "order": 1
+      },
+      {
+        "_id": "2",
+        "question": "Do you offer custom pricing solutions?",
+        "answer": "Yes. Every project is different and we price accordingly. We offer project-based packages as well as ongoing retainer agreements for clients who need consistent creative support.",
+        "order": 2
+      },
+      {
+        "_id": "3",
+        "question": "What industries do you specialise in?",
+        "answer": "We work across fashion, beauty, lifestyle, tech, health, and hospitality. Our visual approach adapts to any industry — our sweet spot is brands with something worth saying.",
+        "order": 3
+      },
+      {
+        "_id": "4",
+        "question": "Can you handle both creative direction and execution?",
+        "answer": "Absolutely — and this is where we shine. We can lead the entire creative process from concept through to delivery, or step in at any stage. You decide how involved you want to be.",
+        "order": 4
+      },
+      {
+        "_id": "5",
+        "question": "Do you provide post-launch support?",
+        "answer": "Yes. We offer revision rounds on all projects and ongoing creative partnerships for clients who want continued support. We build lasting relationships, not one-off deliveries.",
+        "order": 5
+      }
+    ]
+  },
+  "LatestWorks": {
+    "sectionLabel": "Big Projects",
+    "headingLine1": "Latest",
+    "headingLine2": "Works",
+    "description": "We craft visual content that speaks for itself — simple, bold, and purpose-driven. Here is how we turn creative challenges into seamless experiences.",
+    "viewAll": "View All Works"
+  },
+  "Footer": {
+    "cta": "Let's Work Together",
+    "heading": "Have a project\nin mind?",
+    "startConversation": "Start a conversation",
+    "navigation": "Navigation",
+    "services": "Services",
+    "contact": "Contact",
+    "tagline": "A creative studio crafting visual stories that move people.",
+    "copyright": "© {year} Ecco Studio. All rights reserved.",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "videoEditing": "Video Editing",
+    "photoEditing": "Photo Editing",
+    "contentCreation": "Content Creation",
+    "graphicDesign": "Graphic Design"
+  },
+  "ContactPage": {
+    "getInTouch": "Get In Touch",
+    "heading1": "Start a",
+    "heading2": "conversation.",
+    "intro": "Whether you have a fully-formed brief or just an idea that needs shaping, we'd love to hear from you. Most projects start with a conversation.",
+    "sendMessage": "Send a Message",
+    "contactDetails": "Contact Details",
+    "responseTime": "Response Time",
+    "responseTimeValue": "We respond to all enquiries within 24 hours, typically much faster."
+  },
+  "ContactForm": {
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "Email address",
+    "serviceDefault": "Service interested in",
+    "messagePlaceholder": "Tell us about your project",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent. We'll be in touch within 24 hours.",
+    "serviceVideo": "Video Production & Editing",
+    "servicePhoto": "Photo Editing & Retouching",
+    "serviceContent": "Content Creation",
+    "serviceDesign": "Graphic Design & Branding",
+    "serviceMultiple": "Multiple Services"
+  },
+  "ProjectsPage": {
+    "ourWork": "Our Work",
+    "heading": "Projects"
+  },
+  "MoreWorks": {
+    "heading": "More Works",
+    "viewAll": "View All →"
+  }
+}
